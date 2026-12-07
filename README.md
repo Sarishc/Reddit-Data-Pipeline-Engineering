@@ -55,6 +55,7 @@ The pipeline is designed to:
 5. Rename the configuration file and the credentials to the file.
    ```bash
     mv config/config.conf.example config/config.conf
+    cp airflow.env.example airflow.env   # then set the database credentials and a Fernet key
    ```
 6. Starting the containers
    ```bash
